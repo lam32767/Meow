@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MEOW", "MEOW.csproj", "{BFD65A33-85C3-0779-2301-8974D63239AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFD65A33-85C3-0779-2301-8974D63239AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFD65A33-85C3-0779-2301-8974D63239AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFD65A33-85C3-0779-2301-8974D63239AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFD65A33-85C3-0779-2301-8974D63239AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56FF313A-A949-4144-92A8-E69B07A1BD87}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,1 @@
+@curl --request POST --url http://localhost:5000/api/chat --header "content-type:application/json" -d '{"sessionId":0,"message":"Who put the bop in the bop shebop?"

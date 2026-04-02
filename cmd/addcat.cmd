@@ -1,0 +1,1 @@
+@curl --request POST --url http://localhost:5000/cat/items --header "content-type:application/json" --header "Authorization: Bearer %token%" --data "\"%1 %TIME%\""
